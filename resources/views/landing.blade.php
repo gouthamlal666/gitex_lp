@@ -1,3 +1,5 @@
+{{-- Landing page, kept as plain HTML. The verbatim block stops Blade touching Alpine syntax. --}}
+@verbatim
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -19,14 +21,14 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/favicon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
-  <link rel="preload" as="image" href="assets/hero-founder-skyline.webp" fetchpriority="high">
-  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="preload" as="image" href="/assets/hero-founder-skyline.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/assets/css/app.css">
   <script>
     /* Set the motion state before first paint so nothing shows, hides, then animates in */
     (function (d) {
@@ -38,13 +40,13 @@
 
   <!-- Google Tag Manager: paste the ragroup.ae GTM container snippet here. Events go to window.dataLayer. -->
 
-  <script src="assets/js/app.js"></script>
+  <script src="/assets/js/app.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/intersect@3.14.9/dist/cdn.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.14.9/dist/cdn.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/focus@3.14.9/dist/cdn.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.9/dist/cdn.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
-  <script defer src="assets/js/motion.js"></script>
+  <script defer src="/assets/js/motion.js"></script>
 
   <script type="application/ld+json">
   {
@@ -80,7 +82,7 @@
   <div class="mx-auto flex h-16 max-w-site items-center justify-between rounded-2xl border px-3 pl-4 transition-all duration-500 sm:h-[72px] sm:px-4 sm:pl-5"
        :class="scrolled ? 'border-white/10 bg-navy-950/85 shadow-navy backdrop-blur-xl' : 'border-transparent bg-transparent'">
     <a href="https://ragroup.ae/" aria-label="RAG Holdings home" class="flex items-center gap-3">
-      <img src="assets/logo-rag.webp" width="432" height="315" alt="RAG Holdings" class="h-10 w-auto sm:h-12">
+      <img src="/assets/logo-rag.webp" width="432" height="315" alt="RAG Holdings" class="h-10 w-auto sm:h-12">
       <span class="hidden h-8 w-px bg-white/15 md:block"></span>
       <span class="hidden text-[10px] font-bold uppercase leading-tight tracking-[0.18em] text-white/70 md:block">GITEX GLOBAL 2026<br><span class="text-gold">Dubai</span></span>
     </a>
@@ -109,7 +111,7 @@
   <!-- Full-width background photo (wrapper is taller than the hero so the scroll drift never shows an edge) -->
   <div class="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
     <div class="absolute inset-x-0 -bottom-[8%] -top-[8%]" data-hero-media>
-      <img src="assets/hero-founder-skyline.webp" width="1920" height="1280" fetchpriority="high"
+      <img src="/assets/hero-founder-skyline.webp" width="1920" height="1280" fetchpriority="high"
            alt="A founder standing above the Dubai skyline at sunset" class="h-full w-full animate-kenburns object-cover object-[50%_40%]">
     </div>
     <div class="absolute inset-0 bg-navy-950/30"></div>
@@ -153,9 +155,9 @@
           <svg class="h-4 w-4"><use href="#i-check"/></svg> Business setup in 24 hours.
         </p>
         <div class="flex items-center gap-3">
-          <img src="assets/badge-gptw-certified.webp" width="28" height="48" alt="Great Place to Work Certified 2026-27" class="h-10 w-auto flex-none">
-          <img src="assets/badge-best-workplaces-me-2026.webp" width="51" height="48" alt="Best Workplaces in the Middle East 2026" class="h-10 w-auto flex-none">
-          <img src="assets/badge-arabian-business-shortlisted-white.webp" width="39" height="48" alt="Shortlisted, Arabian Business Industry Awards 2026" class="h-10 w-auto flex-none">
+          <img src="/assets/badge-gptw-certified.webp" width="28" height="48" alt="Great Place to Work Certified 2026-27" class="h-10 w-auto flex-none">
+          <img src="/assets/badge-best-workplaces-me-2026.webp" width="51" height="48" alt="Best Workplaces in the Middle East 2026" class="h-10 w-auto flex-none">
+          <img src="/assets/badge-arabian-business-shortlisted-white.webp" width="39" height="48" alt="Shortlisted, Arabian Business Industry Awards 2026" class="h-10 w-auto flex-none">
         </div>
       </div>
     </div>
@@ -238,22 +240,22 @@
 
     <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       <div class="reveal flex flex-col rounded-3xl border border-slate-200 bg-mist p-7 transition duration-500 hover:-translate-y-1 hover:shadow-lift" x-intersect.once="$el.classList.add('is-in')">
-        <div class="flex h-28 items-center"><img src="assets/badge-arabian-business-shortlisted-black.webp" width="97" height="120" loading="lazy" alt="Shortlisted, Consulting Firm of the Year, Arabian Business Industry Awards 2026" class="max-h-28 w-auto"></div>
+        <div class="flex h-28 items-center"><img src="/assets/badge-arabian-business-shortlisted-black.webp" width="97" height="120" loading="lazy" alt="Shortlisted, Consulting Firm of the Year, Arabian Business Industry Awards 2026" class="max-h-28 w-auto"></div>
         <h3 class="mt-6 text-base font-bold text-navy">Shortlisted, Consulting Firm of the Year.</h3>
         <p class="mt-2 text-sm leading-relaxed">Arabian Business Industry Awards 2026. One of 10 firms, alongside Accenture, Bain, BCG and Deloitte.</p>
       </div>
       <div class="reveal flex flex-col rounded-3xl border border-slate-200 bg-mist p-7 transition duration-500 hover:-translate-y-1 hover:shadow-lift" style="--d:80ms" x-intersect.once="$el.classList.add('is-in')">
-        <div class="flex h-28 items-center"><img src="assets/badge-gptw-certified.webp" width="70" height="120" loading="lazy" alt="Great Place to Work Certified" class="max-h-28 w-auto"></div>
+        <div class="flex h-28 items-center"><img src="/assets/badge-gptw-certified.webp" width="70" height="120" loading="lazy" alt="Great Place to Work Certified" class="max-h-28 w-auto"></div>
         <h3 class="mt-6 text-base font-bold text-navy">Great Place to Work Certified.</h3>
         <p class="mt-2 text-sm leading-relaxed">June 2026 to June 2027.</p>
       </div>
       <div class="reveal flex flex-col rounded-3xl border border-slate-200 bg-mist p-7 transition duration-500 hover:-translate-y-1 hover:shadow-lift" style="--d:160ms" x-intersect.once="$el.classList.add('is-in')">
-        <div class="flex h-28 items-center"><img src="assets/badge-best-workplaces-me-2026.webp" width="127" height="120" loading="lazy" alt="Best Workplaces in the Middle East 2026" class="max-h-28 w-auto"></div>
+        <div class="flex h-28 items-center"><img src="/assets/badge-best-workplaces-me-2026.webp" width="127" height="120" loading="lazy" alt="Best Workplaces in the Middle East 2026" class="max-h-28 w-auto"></div>
         <h3 class="mt-6 text-base font-bold text-navy">#56, Best Workplaces in the Middle East 2026.</h3>
       </div>
       <div class="reveal flex flex-col rounded-3xl p-7 transition duration-500 hover:-translate-y-1 hover:shadow-lift" style="--d:240ms" x-intersect.once="$el.classList.add('is-in')"
            :class="cf.incubatorSeal ? 'border border-slate-200 bg-mist' : 'justify-end bg-navy text-white'">
-        <div x-cloak x-show="cf.incubatorSeal" class="flex h-28 items-center"><img src="assets/seal-hamdan-innovation-incubator.webp" width="127" height="120" loading="lazy" alt="Certified incubator, Hamdan Innovation Incubator" class="max-h-28 w-auto"></div>
+        <div x-cloak x-show="cf.incubatorSeal" class="flex h-28 items-center"><img src="/assets/seal-hamdan-innovation-incubator.webp" width="127" height="120" loading="lazy" alt="Certified incubator, Hamdan Innovation Incubator" class="max-h-28 w-auto"></div>
         <span x-show="!cf.incubatorSeal" class="mb-5 block h-0.5 w-10 bg-gold"></span>
         <h3 class="font-bold" :class="cf.incubatorSeal ? 'mt-6 text-base text-navy' : 'text-2xl text-white'">Certified incubator.</h3>
         <p class="mt-2 text-sm leading-relaxed" :class="cf.incubatorSeal ? '' : 'text-white/70'">Hamdan Innovation Incubator.</p>
@@ -288,7 +290,7 @@
       </article>
       <!-- Biz HQ -->
       <article class="reveal group relative flex min-h-[380px] flex-col overflow-hidden rounded-4xl bg-navy text-white shadow-lift transition duration-500 hover:-translate-y-1.5" style="--d:100ms" x-intersect.once="$el.classList.add('is-in')">
-        <img src="assets/centre-rag-biz-hq.webp" width="900" height="600" loading="lazy" alt="RAG Biz HQ reception on Sheikh Zayed Road" class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105">
+        <img src="/assets/centre-rag-biz-hq.webp" width="900" height="600" loading="lazy" alt="RAG Biz HQ reception on Sheikh Zayed Road" class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105">
         <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/60 to-navy-950/0"></div>
         <div class="relative flex items-center justify-between p-8 pb-0">
           <span class="grid h-12 w-12 place-items-center rounded-2xl border border-white/20 bg-navy-950/40 text-gold backdrop-blur"><svg class="h-6 w-6"><use href="#i-pin"/></svg></span>
@@ -327,7 +329,7 @@
           <div class="pointer-events-none absolute -bottom-36 -right-24 h-96 w-96 rounded-full border border-gold/10"></div>
           <div class="relative flex h-full flex-col">
             <div class="flex items-start justify-between">
-              <img src="assets/logo-rag.webp" width="432" height="315" alt="" class="h-10 w-auto sm:h-12">
+              <img src="/assets/logo-rag.webp" width="432" height="315" alt="" class="h-10 w-auto sm:h-12">
               <span class="rounded-full border border-gold/50 px-3 py-1 text-[9px] font-bold uppercase tracking-[0.2em] text-gold sm:text-[10px]">GITEX GLOBAL 2026</span>
             </div>
             <div class="mt-auto">
@@ -390,7 +392,7 @@
       ]" :key="c.t">
         <li class="reveal group relative isolate flex min-h-[150px] flex-col justify-between overflow-hidden rounded-3xl bg-navy p-5 shadow-lift sm:min-h-[180px] sm:p-6"
             :style="'--d:' + (i*60) + 'ms'" x-intersect.once="$el.classList.add('is-in')">
-          <img :src="'assets/' + c.img + '.webp'" :alt="c.alt" width="720" height="560" loading="lazy"
+          <img :src="'/assets/' + c.img + '.webp'" :alt="c.alt" width="720" height="560" loading="lazy"
                class="absolute inset-0 -z-10 h-full w-full object-cover transition duration-[1.2s] ease-out group-hover:scale-110">
           <div class="absolute inset-0 -z-10 bg-gradient-to-t from-navy-950 via-navy-950/65 to-navy-950/55 transition duration-500 group-hover:to-navy-950/30"></div>
           <div class="pointer-events-none absolute inset-0 rounded-3xl ring-1 ring-inset ring-white/10 transition duration-500 group-hover:ring-gold/60"></div>
@@ -441,7 +443,7 @@
       </ol>
       <div class="relative overflow-hidden rounded-4xl border border-white/10 shadow-card">
         <template x-for="(it, i) in items" :key="'img'+i">
-          <img :src="'assets/' + it.img + '.webp'" :alt="it.alt" width="900" height="600" loading="lazy"
+          <img :src="'/assets/' + it.img + '.webp'" :alt="it.alt" width="900" height="600" loading="lazy"
                class="absolute inset-0 h-full w-full object-cover transition duration-700"
                :class="s === i ? 'scale-100 opacity-100' : 'scale-105 opacity-0'">
         </template>
@@ -454,7 +456,7 @@
     <div class="no-scrollbar -mx-5 mt-10 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 pb-2 sm:-mx-8 sm:scroll-px-8 sm:px-8 lg:hidden">
       <template x-for="(it, i) in items" :key="'m'+i">
         <article class="w-[82%] flex-none snap-start sm:w-[46%]">
-          <div class="aspect-[4/3] overflow-hidden rounded-3xl"><img :src="'assets/' + it.img + '.webp'" :alt="it.alt" width="900" height="600" loading="lazy" class="h-full w-full object-cover"></div>
+          <div class="aspect-[4/3] overflow-hidden rounded-3xl"><img :src="'/assets/' + it.img + '.webp'" :alt="it.alt" width="900" height="600" loading="lazy" class="h-full w-full object-cover"></div>
           <h3 class="mt-5 flex items-baseline gap-3 text-lg font-extrabold uppercase"><span class="text-sm text-gold" x-text="String(i+1).padStart(2,'0')"></span><span x-text="it.t"></span></h3>
           <p class="mt-2 text-[15px] text-white/65" x-text="it.d"></p>
         </article>
@@ -485,7 +487,7 @@
           {img:'centre-global-business-hub', t:'RAG Global Business Hub, Al Qusais.', d:'Close to Al Qusais Metro.', alt:'RAG Global Business Hub in Al Qusais'}
         ]" :key="o.img">
         <article class="reveal group relative aspect-[4/5] overflow-hidden rounded-4xl shadow-lift" :style="'--d:' + (i*100) + 'ms'" x-intersect.once="$el.classList.add('is-in')">
-          <img :src="'assets/' + o.img + '.webp'" :alt="o.alt" width="900" height="600" loading="lazy" class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105">
+          <img :src="'/assets/' + o.img + '.webp'" :alt="o.alt" width="900" height="600" loading="lazy" class="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105">
           <div class="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/25 to-transparent"></div>
           <span class="absolute left-5 top-5 rounded-full border border-white/20 bg-navy-950/50 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-gold backdrop-blur" x-text="String(i+1).padStart(2,'0')"></span>
           <div class="absolute inset-x-0 bottom-0 p-6 text-white">
@@ -515,7 +517,7 @@
         <article @mouseenter="a = i" @focusin="a = i" tabindex="0"
                  class="group relative h-[340px] cursor-default overflow-hidden rounded-4xl transition-all duration-700 ease-out sm:h-[400px] lg:h-auto"
                  :class="a === i ? 'lg:flex-[2.6]' : 'lg:flex-1'">
-          <img :src="'assets/' + c.img + '.webp'" :alt="c.alt" width="800" height="1067" loading="lazy" class="absolute inset-0 h-full w-full object-cover transition duration-1000 group-hover:scale-105">
+          <img :src="'/assets/' + c.img + '.webp'" :alt="c.alt" width="800" height="1067" loading="lazy" class="absolute inset-0 h-full w-full object-cover transition duration-1000 group-hover:scale-105">
           <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/50 to-transparent"></div>
           <span class="absolute left-6 top-6 text-xs font-extrabold tracking-[0.2em] text-gold" x-text="String(i+1).padStart(2,'0')"></span>
           <div class="absolute inset-x-0 bottom-0 p-6 sm:p-7">
@@ -562,7 +564,7 @@
         ].filter(p => p.show)" :key="p.n">
         <li class="reveal group" :style="'--d:' + (i*80) + 'ms'" x-intersect.once="$el.classList.add('is-in')">
           <div class="relative aspect-[3/4] overflow-hidden rounded-3xl" :class="i % 2 ? 'bg-[#000814] ring-1 ring-inset ring-gold/30' : 'bg-gold-btn'">
-            <img :src="'assets/' + p.img + '.webp'" :alt="p.n" width="600" height="800" loading="lazy" class="h-full w-full object-cover object-top transition duration-700 group-hover:scale-105">
+            <img :src="'/assets/' + p.img + '.webp'" :alt="p.n" width="600" height="800" loading="lazy" class="h-full w-full object-cover object-top transition duration-700 group-hover:scale-105">
           </div>
           <p class="mt-4 text-base font-bold text-white" x-text="p.n"></p>
           <p class="mt-0.5 text-[13px] text-white/60"><span x-text="p.r"></span><template x-if="p.gv"><span> · <span class="text-gold">Golden Visa</span></span></template></p>
@@ -574,7 +576,7 @@
 
     <div x-show="cf.hugoBoss" class="reveal mt-14 grid overflow-hidden rounded-4xl border border-gold/25 bg-navy-850 md:grid-cols-[1.15fr_1fr]" x-intersect.once="$el.classList.add('is-in')">
       <div class="relative aspect-[900/552] self-start overflow-hidden">
-        <img src="assets/hugo-boss-handshake.webp" width="900" height="552" loading="lazy" alt="HUGO BOSS UAE and RAG Holdings handshake at RAG Biz HQ" class="block h-full w-full object-cover object-[50%_12%]">
+        <img src="/assets/hugo-boss-handshake.webp" width="900" height="552" loading="lazy" alt="HUGO BOSS UAE and RAG Holdings handshake at RAG Biz HQ" class="block h-full w-full object-cover object-[50%_12%]">
       </div>
       <div class="relative flex flex-col justify-center p-8 sm:p-12">
         <div class="pointer-events-none absolute -right-20 -top-20 h-60 w-60 rounded-full bg-gold/15 blur-3xl"></div>
@@ -873,12 +875,12 @@
     <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-12 lg:gap-10">
       <!-- Brand -->
       <div class="lg:col-span-4">
-        <a href="https://ragroup.ae/" aria-label="RAG Holdings home" class="inline-block"><img src="assets/logo-rag.webp" width="432" height="315" loading="lazy" alt="RAG Holdings" class="h-20 w-auto"></a>
+        <a href="https://ragroup.ae/" aria-label="RAG Holdings home" class="inline-block"><img src="/assets/logo-rag.webp" width="432" height="315" loading="lazy" alt="RAG Holdings" class="h-20 w-auto"></a>
         <p class="mt-6 max-w-xs text-sm leading-relaxed">UAE company setup, visas and office space. Meet us during GITEX GLOBAL 2026 in Dubai.</p>
         <div class="mt-7 flex items-center gap-3">
-          <img src="assets/badge-gptw-certified.webp" width="28" height="48" loading="lazy" alt="Great Place to Work Certified 2026-27" class="h-10 w-auto">
-          <img src="assets/badge-best-workplaces-me-2026.webp" width="51" height="48" loading="lazy" alt="Best Workplaces in the Middle East 2026" class="h-10 w-auto">
-          <img src="assets/badge-arabian-business-shortlisted-white.webp" width="39" height="48" loading="lazy" alt="Shortlisted, Arabian Business Industry Awards 2026" class="h-10 w-auto">
+          <img src="/assets/badge-gptw-certified.webp" width="28" height="48" loading="lazy" alt="Great Place to Work Certified 2026-27" class="h-10 w-auto">
+          <img src="/assets/badge-best-workplaces-me-2026.webp" width="51" height="48" loading="lazy" alt="Best Workplaces in the Middle East 2026" class="h-10 w-auto">
+          <img src="/assets/badge-arabian-business-shortlisted-white.webp" width="39" height="48" loading="lazy" alt="Shortlisted, Arabian Business Industry Awards 2026" class="h-10 w-auto">
         </div>
       </div>
 
@@ -973,12 +975,12 @@
 
     <!-- Offer panel -->
     <div class="grain relative isolate flex-none overflow-hidden bg-navy-950 p-6 pr-16 text-white sm:p-8 sm:pr-16 lg:p-10">
-      <img src="assets/hero-founder-skyline.webp" alt="" class="absolute inset-0 -z-10 h-full w-full object-cover object-[30%_50%] opacity-40">
+      <img src="/assets/hero-founder-skyline.webp" alt="" class="absolute inset-0 -z-10 h-full w-full object-cover object-[30%_50%] opacity-40">
       <div class="absolute inset-0 -z-10 bg-gradient-to-br from-navy-950/70 via-navy-950/85 to-navy-950"></div>
       <div class="pointer-events-none absolute -right-24 -top-24 -z-10 h-72 w-72 rounded-full bg-gold/20 blur-3xl"></div>
 
       <div class="flex items-center gap-3">
-        <img src="assets/logo-rag.webp" width="432" height="315" alt="RAG Holdings" class="h-9 w-auto sm:h-11">
+        <img src="/assets/logo-rag.webp" width="432" height="315" alt="RAG Holdings" class="h-9 w-auto sm:h-11">
         <span class="rounded-full border border-gold/50 px-3 py-1 text-[9px] font-bold uppercase tracking-[0.2em] text-gold sm:text-[10px]" x-text="isAfter ? 'FOUNDER PASS' : 'GITEX GLOBAL 2026'">GITEX GLOBAL 2026</span>
       </div>
       <h2 id="popup-title" class="mt-5 text-[24px] font-extrabold uppercase leading-[1.04] tracking-[-0.03em] sm:text-[32px] lg:mt-8 lg:text-[38px]">
@@ -1004,9 +1006,9 @@
         </ul>
         <p class="mt-8 border-t border-white/10 pt-5 text-sm font-semibold text-white">No cost and no commitment.</p>
         <div class="mt-5 flex items-center gap-3">
-          <img src="assets/badge-gptw-certified.webp" alt="Great Place to Work Certified 2026-27" class="h-10 w-auto">
-          <img src="assets/badge-best-workplaces-me-2026.webp" alt="Best Workplaces in the Middle East 2026" class="h-10 w-auto">
-          <img src="assets/badge-arabian-business-shortlisted-white.webp" alt="Shortlisted, Arabian Business Industry Awards 2026" class="h-10 w-auto">
+          <img src="/assets/badge-gptw-certified.webp" alt="Great Place to Work Certified 2026-27" class="h-10 w-auto">
+          <img src="/assets/badge-best-workplaces-me-2026.webp" alt="Best Workplaces in the Middle East 2026" class="h-10 w-auto">
+          <img src="/assets/badge-arabian-business-shortlisted-white.webp" alt="Shortlisted, Arabian Business Industry Awards 2026" class="h-10 w-auto">
         </div>
       </div>
     </div>
@@ -1150,3 +1152,4 @@
 
 </body>
 </html>
+@endverbatim

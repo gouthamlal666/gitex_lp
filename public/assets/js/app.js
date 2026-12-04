@@ -24,9 +24,9 @@ window.RAG_CONFIG = {
     incubatorSeal: false  // Seal image (Dubai SME marks). Text only until cleared.
   },
 
-  // Lead endpoint: POST JSON, 2xx = success (Apps Script web app, CRM webhook...).
+  // Lead endpoint: POST JSON, 2xx = success. '/leads' saves to the Laravel database (admin at /admin).
   // Empty = demo mode (simulated success, payload logged to the console).
-  formEndpoint: '',
+  formEndpoint: '/leads',
   recaptchaSiteKey: '', // reCAPTCHA v3, invisible. Empty = skipped.
 
   phone: '971586046586',
@@ -355,7 +355,7 @@ window.RAG_CONFIG = {
               console.info('[RAG GITEX] Demo mode, no formEndpoint set. Lead payload:', data);
               return new Promise(function (r) { setTimeout(r, 900); });
             }
-            return fetch(C.formEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+            return fetch(C.formEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
               .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); });
           }).then(function () {
             track('generate_lead', { meet_how: data.meet_how, setting_up: data.setting_up, start_when: data.start_when, visas: data.visas || '', utm_source: data.utm_source || '', form_location: where });

@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ['./index.html', './assets/js/**/*.js'],
+  content: ['./resources/views/**/*.blade.php', './public/assets/js/**/*.js', './app/Livewire/**/*.php'],
   theme: {
     extend: {
       colors: {
