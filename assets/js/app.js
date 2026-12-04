@@ -267,7 +267,7 @@ window.RAG_CONFIG = {
         e: {},
 
         get meetOptions() {
-          var o = ['At RAG Biz HQ', 'Online video call', 'WhatsApp chat first'];
+          var o = ['At RAG Biz HQ, Sheikh Zayed Road', 'Online video call', 'WhatsApp chat first'];
           if (Alpine.$data(document.body).isSummit) o.unshift('At the GITEX Summit (7 Dec)');
           return o;
         },

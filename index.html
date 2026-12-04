@@ -92,7 +92,7 @@
       <a href="#faq" class="transition hover:text-gold">FAQ</a>
     </nav>
     <div class="flex items-center gap-2">
-      <a :href="waUrl" :target="waTarget" rel="noopener" @click="wa('header')" aria-label="WhatsApp our sales team"
+      <a :href="waUrl" :target="waTarget" rel="noopener" @click="wa('header')" aria-label="Talk to a Growth Architect on WhatsApp"
          class="hidden h-11 w-11 place-items-center rounded-xl border border-white/15 text-white transition hover:border-gold hover:text-gold sm:grid">
         <svg class="h-5 w-5"><use href="#i-wa"/></svg>
       </a>
@@ -139,13 +139,13 @@
       </div>
 
       <p class="hero-in mt-6 max-w-[56ch] text-base leading-relaxed text-white/75 sm:text-lg" style="--hd:520ms"
-         x-text="isAfter ? 'Thank you to everyone we met at GITEX GLOBAL 2026. Book a follow-up call or visit RAG Biz HQ.' : (isSummit ? 'Meet our team at the Summit on 7 December, or at RAG Biz HQ and online all week. Claim your Founder Pass for company formation, visas, office and banking support.' : 'Meet our team at RAG Biz HQ or online during GITEX week. Claim your Founder Pass for company formation, visas, office and banking support.')">
-        Meet our team at the Summit on 7 December, or at RAG Biz HQ and online all week. Claim your Founder Pass for company formation, visas, office and banking support.
+         x-text="isAfter ? 'Thank you to everyone we met at GITEX GLOBAL 2026. Book a follow-up call or visit RAG Biz HQ on Sheikh Zayed Road.' : (isSummit ? 'Meet our team at the Summit on 7 December, or at RAG Biz HQ on Sheikh Zayed Road and online all week. Claim your Founder Pass for company formation, visas, office and banking support.' : 'Meet our team at RAG Biz HQ on Sheikh Zayed Road or online during GITEX week. Claim your Founder Pass for company formation, visas, office and banking support.')">
+        Meet our team at the Summit on 7 December, or at RAG Biz HQ on Sheikh Zayed Road and online all week. Claim your Founder Pass for company formation, visas, office and banking support.
       </p>
 
       <div class="hero-in mt-9 flex flex-col gap-3 sm:flex-row sm:items-center" style="--hd:620ms">
         <a href="#book" @click.prevent="toForm()" class="btn-gold">Book a meeting <svg><use href="#i-arrow"/></svg></a>
-        <a :href="waUrl" :target="waTarget" rel="noopener" @click="wa('hero')" class="btn-glass"><svg class="text-gold"><use href="#i-wa"/></svg> WhatsApp our sales team</a>
+        <a :href="waUrl" :target="waTarget" rel="noopener" @click="wa('hero')" class="btn-glass"><svg class="text-gold"><use href="#i-wa"/></svg> Talk to a Growth Architect</a>
       </div>
 
       <div class="hero-in mt-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6" style="--hd:720ms">
@@ -165,7 +165,7 @@
       <div class="hero-in ml-auto w-full max-w-[440px] space-y-4" style="--hd:240ms">
         <div class="flex w-max items-center gap-2.5 rounded-full border border-white/15 bg-navy-950/50 py-2 pl-3 pr-4 text-[11px] font-bold uppercase tracking-[0.14em] text-white backdrop-blur-md">
           <span class="h-2 w-2 flex-none animate-pulsering rounded-full bg-gold"></span>
-          <span x-text="isSummit ? 'Dubai World Trade Centre' : 'RAG Biz HQ, Dubai'">Dubai World Trade Centre</span>
+          <span x-text="isSummit ? 'Dubai World Trade Centre' : 'RAG Biz HQ, Sheikh Zayed Road'">Dubai World Trade Centre</span>
         </div>
 
         <div class="glass relative overflow-hidden !bg-navy-950/55 p-6 sm:p-7">
@@ -183,7 +183,7 @@
           </div>
           <a href="#book" @click.prevent="toForm()" class="group flex items-center gap-4">
             <span class="grid h-12 w-12 flex-none place-items-center rounded-xl bg-gold-btn text-base font-extrabold text-navy" x-text="passCount">5</span>
-            <span class="flex-1 text-[12px] font-semibold leading-snug text-white/75"><span class="block text-sm font-extrabold uppercase tracking-[0.08em] text-white">Claim your Founder Pass</span><span x-text="passCount + ' benefits'">5 benefits</span> · No cost and no commitment.</span>
+            <span class="flex-1 text-[12px] font-semibold leading-snug text-white/75"><span class="block text-sm font-extrabold uppercase tracking-[0.08em] text-white">Claim your Founder Pass</span>Your entry to the UAE and global business ecosystem. <span x-text="passCount + ' benefits'">5 benefits</span>, no cost.</span>
             <span class="grid h-10 w-10 flex-none place-items-center rounded-full border border-gold/50 text-gold transition group-hover:translate-x-1 group-hover:bg-gold group-hover:text-navy"><svg class="h-4 w-4"><use href="#i-arrow"/></svg></span>
           </a>
         </div>
@@ -295,8 +295,8 @@
           <span class="text-xs font-bold tracking-[0.2em] text-white/60" x-text="isSummit ? '02' : '01'">02</span>
         </div>
         <div class="relative mt-auto p-8">
-          <h3 class="text-xl font-bold">At RAG Biz HQ.</h3>
-          <p class="mt-2 text-[15px] leading-relaxed text-white/80">Our Sheikh Zayed Road centre is a short drive from Dubai World Trade Centre. Your meeting room is ready.</p>
+          <h3 class="text-xl font-bold">At RAG Biz HQ, Sheikh Zayed Road.</h3>
+          <p class="mt-2 text-[15px] leading-relaxed text-white/80">A prime Sheikh Zayed Road address, a short drive from Dubai World Trade Centre and the GITEX venue. Your meeting room is ready.</p>
         </div>
       </article>
       <!-- Online -->
@@ -346,14 +346,14 @@
       <div class="reveal" x-intersect.once="$el.classList.add('is-in')">
         <p class="eyebrow-dark" x-text="isAfter ? 'FOUNDER PASS' : 'FOR GITEX GLOBAL 2026 VISITORS'">FOR GITEX GLOBAL 2026 VISITORS</p>
         <h2 id="pass-title" class="h-section mt-5">Your Founder Pass includes <span class="text-gold-grad" x-text="passWord">five</span> things</h2>
-        <p class="mt-5 text-lg font-semibold text-white/85">Book a meeting and get all <span x-text="passWord">five</span>. No cost and no commitment.</p>
+        <p class="mt-5 text-lg font-semibold text-white/85">Get the Founder Pass to enter the UAE and global business ecosystem. Book a meeting and get all <span x-text="passWord">five</span>. No cost and no commitment.</p>
       </div>
       <ol class="mt-10 space-y-1">
         <template x-for="(b, i) in [
             {k:'base', t:'A setup strategy session.', d:'A senior consultant maps your activity, free zone or mainland, visas and office. You leave with a written plan.'},
             {k:'benefitGolden', t:'A Golden Visa eligibility check.', d:'We check whether you, your partners or your family qualify.'},
             {k:'benefitBank', t:'A bank-readiness check.', d:'We review your documents before you apply, so the bank receives a complete file.'},
-            {k:'benefitDay', t:'A day at RAG Biz HQ.', d:'Work from our Sheikh Zayed Road centre for a day, with a meeting room.'},
+            {k:'benefitDay', t:'A day at RAG Biz HQ, Sheikh Zayed Road.', d:'Work from our Sheikh Zayed Road centre for a day, with a meeting room.'},
             {k:'benefitClub', t:'An invitation to RAG Club.', d:'Meet founders and partners at our next RAG Club evening.'}
           ]" :key="b.k">
           <li x-show="b.k === 'base' || cf[b.k]" class="reveal group grid grid-cols-[64px_1fr] gap-4 border-t border-gold/25 py-5 transition sm:grid-cols-[84px_1fr]" :style="'--d:' + (i*80) + 'ms'" x-intersect.once="$el.classList.add('is-in')">
@@ -637,7 +637,7 @@
     <div class="pointer-events-none absolute left-[12%] right-[12%] top-[60px] hidden h-px bg-gradient-to-r from-gold/0 via-gold to-gold/0 lg:block" aria-hidden="true"></div>
     <ol class="relative grid gap-5 lg:grid-cols-3">
       <template x-for="(s, i) in [
-          {t:'Talk to us.', d:'Message our sales team on WhatsApp or fill in the form.' + (cf.replyTime ? ' We reply within one working day.' : '')},
+          {t:'Talk to us.', d:'Message a Growth Architect on WhatsApp or fill in the form.' + (cf.replyTime ? ' We reply within one working day.' : '')},
           {t:'Get your plan.', d:'We map your setup, visas, office and costs in writing.'},
           {t:'Launch.', d:'We file, follow up and hand over your licence, visas and office access.'}
         ]" :key="s.t">
@@ -651,7 +651,7 @@
     </div>
     <div class="mt-10 flex flex-col gap-3 sm:flex-row">
       <a href="#book" @click.prevent="toForm()" class="btn-gold">Book a meeting <svg><use href="#i-arrow"/></svg></a>
-      <a :href="waUrl" :target="waTarget" rel="noopener" @click="wa('how')" class="btn-line"><svg class="text-[#128C7E]"><use href="#i-wa"/></svg> WhatsApp our sales team</a>
+      <a :href="waUrl" :target="waTarget" rel="noopener" @click="wa('how')" class="btn-line"><svg class="text-[#128C7E]"><use href="#i-wa"/></svg> Talk to a Growth Architect</a>
     </div>
   </div>
 </section>
@@ -662,7 +662,7 @@
     <div class="reveal lg:sticky lg:top-32 lg:self-start" x-intersect.once="$el.classList.add('is-in')">
       <h2 id="faq-title" class="h-section text-navy">Straight answers before you <span class="bg-gradient-to-r from-gold-600 to-gold-700 bg-clip-text text-transparent">start</span></h2>
       <div class="mt-8 rounded-3xl bg-navy p-6 text-white">
-        <p class="text-sm text-white/75">Ask the sales team directly.</p>
+        <p class="text-sm text-white/75">Ask a Growth Architect directly.</p>
         <div class="mt-4 flex flex-col gap-3 sm:flex-row lg:flex-col">
           <a :href="waUrl" :target="waTarget" rel="noopener" @click="wa('faq')" class="btn-gold !min-h-[48px] flex-1"><svg><use href="#i-wa"/></svg> WhatsApp us</a>
           <a href="tel:+971586046586" @click="call('faq')" class="btn-glass !min-h-[48px] flex-1">+971 58 604 6586</a>
@@ -848,14 +848,14 @@
             </button>
           </div>
           <p class="mt-4 text-[13px] leading-relaxed text-slate-500">
-            <span x-text="cf.replyTime ? 'Our sales team will confirm your meeting on WhatsApp within one working day.' : 'Our sales team will contact you on WhatsApp soon.'"></span> Your details stay with RAG.
+            <span x-text="cf.replyTime ? 'A Growth Architect will confirm your meeting on WhatsApp within one working day.' : 'A Growth Architect will contact you on WhatsApp soon.'"></span> Your details stay with RAG.
           </p>
         </form>
 
         <!-- Thank you -->
         <div x-show="done" x-cloak x-ref="thanks" tabindex="-1" class="py-4 text-center outline-none" x-transition:enter="transition duration-500" x-transition:enter-start="opacity-0 scale-95">
           <span class="mx-auto grid h-20 w-20 place-items-center rounded-full bg-navy text-gold shadow-navy"><svg class="h-9 w-9"><use href="#i-check"/></svg></span>
-          <p class="mx-auto mt-8 max-w-md text-lg font-semibold leading-relaxed text-navy">Thank you. Your meeting request is in and your Founder Pass is reserved. Our sales team will message you on WhatsApp to confirm a time.</p>
+          <p class="mx-auto mt-8 max-w-md text-lg font-semibold leading-relaxed text-navy">Thank you. Your meeting request is in and your Founder Pass is reserved. A Growth Architect will message you on WhatsApp to confirm a time.</p>
           <a :href="waUrl" :target="waTarget" rel="noopener" @click="wa('thank_you')" class="btn-gold mt-8"><svg><use href="#i-wa"/></svg> Message us now on WhatsApp</a>
         </div>
       </div>
@@ -993,7 +993,7 @@
               {k:'base', t:'A setup strategy session.'},
               {k:'benefitGolden', t:'A Golden Visa eligibility check.'},
               {k:'benefitBank', t:'A bank-readiness check.'},
-              {k:'benefitDay', t:'A day at RAG Biz HQ.'},
+              {k:'benefitDay', t:'A day at RAG Biz HQ, Sheikh Zayed Road.'},
               {k:'benefitClub', t:'An invitation to RAG Club.'}
             ]" :key="b.k">
             <li x-show="b.k === 'base' || cf[b.k]" class="flex items-center gap-3 text-sm font-semibold text-white/90">
@@ -1121,13 +1121,13 @@
             </button>
           </div>
           <p class="mt-4 text-[13px] leading-relaxed text-slate-500">
-            <span x-text="cf.replyTime ? 'Our sales team will confirm your meeting on WhatsApp within one working day.' : 'Our sales team will contact you on WhatsApp soon.'"></span> Your details stay with RAG.
+            <span x-text="cf.replyTime ? 'A Growth Architect will confirm your meeting on WhatsApp within one working day.' : 'A Growth Architect will contact you on WhatsApp soon.'"></span> Your details stay with RAG.
           </p>
         </form>
 
         <div x-show="done" x-cloak x-ref="thanks" tabindex="-1" class="py-4 text-center outline-none" x-transition:enter="transition duration-500" x-transition:enter-start="opacity-0 scale-95">
           <span class="mx-auto grid h-20 w-20 place-items-center rounded-full bg-navy text-gold shadow-navy"><svg class="h-9 w-9"><use href="#i-check"/></svg></span>
-          <p class="mx-auto mt-8 max-w-md text-lg font-semibold leading-relaxed text-navy">Thank you. Your meeting request is in and your Founder Pass is reserved. Our sales team will message you on WhatsApp to confirm a time.</p>
+          <p class="mx-auto mt-8 max-w-md text-lg font-semibold leading-relaxed text-navy">Thank you. Your meeting request is in and your Founder Pass is reserved. A Growth Architect will message you on WhatsApp to confirm a time.</p>
           <a :href="waUrl" :target="waTarget" rel="noopener" @click="wa('popup_thank_you')" class="btn-gold mt-8"><svg><use href="#i-wa"/></svg> Message us now on WhatsApp</a>
         </div>
         <p x-show="!done" class="mt-5 flex items-center justify-center gap-2 border-t border-slate-100 pt-5 text-[13px] text-slate-500">
@@ -1142,7 +1142,7 @@
 </div>
 
 <!-- Desktop floating WhatsApp -->
-<a x-cloak :href="waUrl" :target="waTarget" rel="noopener" @click="wa('floating')" aria-label="WhatsApp our sales team"
+<a x-cloak :href="waUrl" :target="waTarget" rel="noopener" @click="wa('floating')" aria-label="Talk to a Growth Architect on WhatsApp"
    class="fixed bottom-6 right-6 z-50 hidden h-14 w-14 place-items-center rounded-full bg-gold-btn text-navy shadow-gold transition duration-500 hover:scale-105 lg:grid"
    :class="heroGone && !formOn ? 'translate-y-0 opacity-100 animate-pulsering' : 'pointer-events-none translate-y-6 opacity-0'">
   <svg class="h-6 w-6"><use href="#i-wa"/></svg>
